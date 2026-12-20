@@ -762,7 +762,7 @@ class chararray(ndarray):
 
         See Also
         --------
-        center
+        char.center
         """
         return asarray(center(self, width, fillchar))
 
@@ -991,7 +991,7 @@ class chararray(ndarray):
 
         See Also
         --------
-        partition
+        char.partition
         """
         return asarray(partition(self, sep))
 
@@ -1050,7 +1050,7 @@ class chararray(ndarray):
 
         See Also
         --------
-        rpartition
+        char.rpartition
         """
         return asarray(rpartition(self, sep))
 
